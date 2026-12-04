@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "en": {
+      "Alle Lehrkräfte": "All teachers",
+      "Alle Probestunden sind erfasst.": "All trial lessons are recorded.",
+      "Als Nächstes: {0} — {1} bei {2}.": "Next up: {0} — {1} at {2}.",
+      "Anstehend": "Upcoming",
+      "Erfassen": "Record",
+      "Ergebnis offen": "Outcome open",
+      "Im Zeitraum": "In period",
+      "Je Lehrkraft": "Per teacher",
+      "Kein Vertrag": "No contract",
+      "Keine Probestunden anstehend — alles erfasst.": "No upcoming trial lessons — all recorded.",
+      "Keine Probestunden in diesem Zeitraum.": "No trial lessons in this period.",
+      "Keine offenen Nachfassungen.": "No open follow-ups.",
+      "Lehrkraft": "Teacher",
+      "Noch nicht als stattgefunden markiert": "Not yet marked as held",
+      "Probestunde buchen": "Book trial lesson",
+      "Probestundenzeit": "Trial lesson time",
+      "Sperrzeit": "Blocked time",
+      "Stattgefunden, ohne Vertrag": "Held, no contract",
+      "Verträge": "Contracts",
+      "{0}: Ergebnis der Probestunde noch offen.": "{0}: Trial lesson outcome still open."
+    }
+  },
+  "v": 1
+}

@@ -1,0 +1,29 @@
+{
+  "LehrkraefteDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Schneider",
+    "email": "z. B. anna.schneider@musikschule.de"
+  },
+  "ProbestundenzeitenDialog.tsx": {
+    "lehrkraft": "Welche Lehrkraft?",
+    "wochentag": "z. B. Montag, Dienstag",
+    "startzeit": "z. B. 16:00"
+  },
+  "SperrzeitenDialog.tsx": {
+    "bezeichnung": "z. B. Sommerferien",
+    "startdatum": "Wann beginnt die Sperrzeit?",
+    "enddatum": "Wann endet die Sperrzeit?"
+  },
+  "BuchungenDialog.tsx": {
+    "schueler_vorname": "z. B. Anna",
+    "schueler_nachname": "z. B. Müller",
+    "geburtsdatum": "Wann wurde der Schüler geboren?",
+    "bisher_gespielt": "Stücke, Dauer, Unterricht",
+    "email": "z. B. anna@beispiel.de",
+    "eb_vorname": "z. B. Thomas",
+    "eb_nachname": "z. B. Müller",
+    "lehrkraft": "Welche Lehrkraft?",
+    "probestundenzeit": "Welche Probestundenzeit?",
+    "termin": "Wann ist die Probestunde?"
+  }
+}
